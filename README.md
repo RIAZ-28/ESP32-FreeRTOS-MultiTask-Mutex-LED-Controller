@@ -128,5 +128,8 @@ and shorter scheduling intervals.
 
 ## Demo
 
-[Short clip: three LEDs blinking at different rates, UART commands, and button
-pause behavior]
+<a href="https://github.com/user-attachments/assets/ae447b9b-a566-46ac-939c-cd80fa68b080">
+  <img src="frtos_mutex_media/circuit.jpeg" width="450">
+</a>
+
+Click the image above to watch the demo video.
